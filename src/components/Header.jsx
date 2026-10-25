@@ -30,7 +30,7 @@ export default function Header() {
             className="bg-gradient-to-r from-[#8b3cf7] to-[#e040fb] bg-clip-text text-transparent"
             style={{ WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}
           >
-           Media.co
+           Media
           </span>
         </div>
 
