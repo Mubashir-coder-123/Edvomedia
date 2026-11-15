@@ -155,12 +155,12 @@ export default function Home() {
   {
     title: "E-Commerce Brand Launch",
     thumbnail: "https://sylius.com/wp-content/uploads/2024/05/16-9-1.png",
-    videoId: "aN62U6BVYtY",
+    videoId: "jbHEHuaL4vU",
   },
   {
     title: "Long Form Video Editing",
     thumbnail: "https://fiverr-res.cloudinary.com/t_mobile_web_2,q_auto,f_auto/gigs/486869890/original/ee3bd11147496ebf5f5ea016bfff005845719788.png",
-    videoId: "RlsxnU3LCis",
+    videoId: "Q1qb7yf8CFA",
   },
   {
     title: "Shopify Store",
@@ -170,17 +170,17 @@ export default function Home() {
   {
     title: "Graphics Designing",
     thumbnail: "https://img.magnific.com/free-vector/cartoon-graphic-design-landing-page_52683-70881.jpg?semt=ais_hybrid&w=740&q=80",
-    videoId: "GbcR9Saq04U",
+    videoId: "amxZlyWdWpw?si=WVrrTk7AcVitRYrL",
   },
   {
     title: "Instagram Reels ",
     thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBl-2f4JhSY-Mo6TU4U2bdLNbZ92DKy-PcmQ&s",
-    videoId: "b0bmL3TnCBY",
+    videoId: "ES37lN2xyBQ",
   },
   {
     title: "Digital marketing",
     thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9i541SsEAYx0vs4h0QTrvLackZI9sQ30tig&s",
-    videoId: "SfMT4Agg8Xw",
+    videoId: "/w3gOoAnFmKM",
   },
 ];
 
@@ -194,9 +194,9 @@ export default function Home() {
   ];
 
   const packages = [
-    { name: "Basic", tagline: "Perfect to get started", price: "$149", period: "Billed monthly", featured: false, btnLabel: "Get Started", features: ["Shopify Store Setup (up to 10 products)", "Logo & Basic Brand Kit", "4 Edited Videos / Month", "8 Social Media Graphics", "Email Support", "1 Revision Round"] },
+    { name: "Basic", tagline: "Perfect to get started", price: "$149", period: "Billed monthly", featured: false, btnLabel: "Book a Free Call", features: ["Shopify Store Setup (up to 10 products)", "Logo & Basic Brand Kit", "4 Edited Videos / Month", "8 Social Media Graphics", "Email Support", "1 Revision Round"] },
     { name: "Medium", tagline: "Scale with confidence", price: "$349", period: "Billed monthly", featured: true, btnLabel: "Book a Free Call", features: ["Full Shopify Store (unlimited products)", "Complete Brand Identity Kit", "12 Edited Videos / Month", "20 Social Media Graphics / Month", "1 VSL or Ad Video", "Priority WhatsApp Support", "3 Revision Rounds", "Monthly Strategy Call"] },
-    { name: "Premium", tagline: "For serious growth", price: "$699", period: "Billed monthly", featured: false, btnLabel: "Get Started", features: ["Everything in Medium", "Custom Website + Landing Pages", "Unlimited Video Editing", "Unlimited Graphics", "Paid Ads Setup (Meta / TikTok)", "Dedicated Account Manager", "Unlimited Revisions", "Weekly Strategy Calls", "Priority 24hr Turnaround"] },
+    { name: "Premium", tagline: "For serious growth", price: "$699", period: "Billed monthly", featured: false, btnLabel: "Book a Free Call", features: ["Everything in Medium", "Custom Website + Landing Pages", "Unlimited Video Editing", "Unlimited Graphics", "Paid Ads Setup (Meta / TikTok)", "Dedicated Account Manager", "Unlimited Revisions", "Weekly Strategy Calls", "Priority 24hr Turnaround"] },
   ];
 
   return (

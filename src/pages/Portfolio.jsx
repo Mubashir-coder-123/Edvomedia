@@ -4,18 +4,18 @@ import Footer from "../components/Footer";
 
 const ALL_PROJECTS = [
   {
-    id: 1, cat: "video-editing", title: "YouTube Channel Rebrand",
+    id: 1, cat: "video-editing", title: "Video Editing",
     desc: "Full intro, outro, thumbnails & reel package for a lifestyle creator.",
     tag: "Video Editing", gradient: "linear-gradient(135deg,#130f22 0%,#2a1f40 100%)",
-    url: "https://www.youtube.com/embed/ahw-9huChlU?si=zOk0QpSIBMbB8nEX",
-    videoId: "ahw-9huChlU",
+    url: "https://www.youtube.com/embed/Q1qb7yf8CFA?si=ZBws2G7Um4x4WD2h",
+    videoId: "Q1qb7yf8CFA",
   },
   {
     id: 2, cat: "video-editing", title: "Instagram Reels Package",
     desc: "8 viral-format reels with hooks, captions & audio sync for a fashion brand.",
     tag: "Video Editing", gradient: "linear-gradient(135deg,#1a1030 0%,#2e2050 100%)",
-    url: "https://www.youtube.com/embed/hkTI_EO3UAU?si=vDBXvfLZ47pxo0iI",
-    videoId: "hkTI_EO3UAU",
+    url: "https://www.youtube.com/embed/ES37lN2xyBQ?si=5lWQc8l3JcwpVWYQ",
+    videoId: "ES37lN2xyBQ",
   },
   {
     id: 3, cat: "video-editing", title: "VSL Video Ad",
